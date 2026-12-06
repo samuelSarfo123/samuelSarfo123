@@ -1,2 +1,3 @@
-# samuelSarfpo123
- Frontend developer profile featuring my projects and the work behind them.
+# Hi, I’m Samuel Sarfo
+
+I’m a frontend developer building responsive web apps. I enjoy turning designs into interfaces that feel easy to use.
